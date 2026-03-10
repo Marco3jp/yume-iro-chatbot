@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "qdrant": {
+      "url": "http://localhost:8000/sse"
+    }
+  }
+}
