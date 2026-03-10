@@ -1,11 +1,11 @@
 {
   "dependencies": {
-    "@langchain/core": "^0.3.42",
-    "@langchain/google-genai": "^0.1.10",
-    "discord.js": "^14.18.0"
+    "@langchain/core": "^1.1.31",
+    "@langchain/google-genai": "^2.1.24",
+    "discord.js": "^14.25.1"
   },
   "devDependencies": {
-    "esbuild": "^0.25.1"
+    "esbuild": "^0.27.3"
   },
   "scripts": {
     "start": "npm run build && node ./bundle.js",
